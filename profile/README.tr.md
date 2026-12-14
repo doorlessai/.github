@@ -1,56 +1,37 @@
-<div align="center">
+<p align="center"><a href="https://github.com/doorlessai">🇺🇸&nbsp;EN</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.zh-CN.md">🇨🇳&nbsp;简中</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.ja.md">🇯🇵&nbsp;日本語</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.ko.md">🇰🇷&nbsp;한국어</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.fr.md">🇫🇷&nbsp;FR</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.pt-BR.md">🇧🇷&nbsp;PT-BR</a> &nbsp; <strong>🇹🇷&nbsp;TR</strong> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.id.md">🇮🇩&nbsp;ID</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.es.md">🇪🇸&nbsp;ES</a></p>
 
-[🇺🇸 EN](https://github.com/doorlessai) · [🇨🇳 简中](https://github.com/doorlessai/.github/blob/main/profile/README.zh-CN.md) · [🇯🇵 日本語](https://github.com/doorlessai/.github/blob/main/profile/README.ja.md) · [🇰🇷 한국어](https://github.com/doorlessai/.github/blob/main/profile/README.ko.md) · [🇫🇷 FR](https://github.com/doorlessai/.github/blob/main/profile/README.fr.md) · [🇧🇷 PT-BR](https://github.com/doorlessai/.github/blob/main/profile/README.pt-BR.md) · [**🇹🇷 TR**](https://github.com/doorlessai/.github/blob/main/profile/README.tr.md) · [🇮🇩 ID](https://github.com/doorlessai/.github/blob/main/profile/README.id.md) · [🇪🇸 ES](https://github.com/doorlessai/.github/blob/main/profile/README.es.md)
+<p align="center"><img src="https://doorlessai.github.io/.github/assets/doorless-world.png" alt="Doorless Labs" width="100%"></p>
 
-<p><img src="https://doorlessai.github.io/.github/assets/doorless-hero.png?v=2" width="100%" alt="Doorless Labs — The internet gave everyone a voice. We're giving everyone a studio." /></p>
+<h3 align="center">İnternet herkesin sesini duyurmasını sağladı.<br>Biz de herkese bir stüdyo sunuyoruz.</h3>
 
-[![Live Studio](https://img.shields.io/badge/Live_Studio-100%2B_Styles-F59E0B?style=for-the-badge&logo=youtube&logoColor=white)](https://doorlessai.github.io/explainer-video/?lang=tr)
-[![X](https://img.shields.io/badge/X-Tutorials_%26_Drops-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AveryRunsAI)
-[![Telegram](https://img.shields.io/badge/Telegram-2%2C000%2B_Creators-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.me/stickmanskill)
+Anlatacak bir hikâyesi olan herkesin tek başına film yapabilmesini istiyoruz. Bu yüzden bir animasyon stüdyosunun olanaklarını açık kaynaklı yapay zekâ araçlarıyla herkese sunuyoruz.
 
-</div>
+## [Stickman Video Director&nbsp;↗](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md#quick-start "Hızlı başlangıç")
 
-Otuz yıl boyunca her teknoloji dalgası ufku aydınlattı — ancak gerçek prodüksiyon stüdyosunu kilitli kapıların ardında tuttu.
+Birkaç satır yazıyla hikâyeni animasyona dönüştür.
 
-**Bu yüzden kapısız bir stüdyo kurduk.**
+<p><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — Birkaç satır yazıyla hikâyeni animasyona dönüştür." width="100%"></p>
 
-Teknik geçmişiniz, bütçeniz veya ekipmanınız ne olursa olsun doğrudan içeri girin. Burada **Claude Code, Codex, Antigravity, Cursor ve daha fazlası** için açık kaynak AI video yönetmenleri ve saf kodla yazılmış 3D görsel motorlar geliştiriyoruz — bir kıvılcım merak, estetik zevk ve sade bir metin istemiyle bir dünyaya hayat verebilmeniz için.
+- Elle çizilmiş karakterlerden beyaz tahta animasyonlarına kadar **20 tarz** arasından seçim yap.
+- Üretimden önce senaryoyu ve resimli taslağı gözden geçir.
+- Seslendirme, altyazı ve ses efektleri ekle.
 
-Kapı bekçisi yok. Platform kilidi yok. Her hafta dünyanın dört bir yanından üreticilerle açık kaynakta yeni görsel stiller ve yaratıcı araçlar doğuyor.
+[**🎨&nbsp;Tarzları&nbsp;incele**](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md#style-gallery) · [**💬&nbsp;Gruba&nbsp;katıl**](https://telegram.me/stickmanskill)
 
-✨ *Creativity belongs in the open.*
+## [Explainer Video&nbsp;↗](https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.tr.md#quick-start "Hızlı başlangıç")
+
+Bir fikri, verileri veya GitHub deposunu açıklayıcı bir videoya ya da ürün tanıtım filmine dönüştür.
+
+<p><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — Bir fikri, verileri veya GitHub deposunu açıklayıcı bir videoya ya da ürün tanıtım filmine dönüştür." width="100%"></p>
+
+- Veri görselleştirmeleri, 3B sahneler ve ürün demoları için **132 şablon** arasından seçim yap.
+- Animasyonu kodla düzenle ve kendi bilgisayarında oluştur.
+- Yatay (16:9) veya dikey (9:16) **1080p MP4** olarak dışa aktar.
+
+[**🗂️&nbsp;Şablonlara&nbsp;göz&nbsp;at**](https://doorlessai.github.io/explainer-video/?lang=tr) · [**💬&nbsp;Gruba&nbsp;katıl**](https://t.me/explainerskill)
 
 ---
 
-### 🎬 Amiral Gemisi Açık Kaynak Projeler
+<p align="center">Claude Code &nbsp;·&nbsp; Codex &nbsp;·&nbsp; Antigravity &nbsp;·&nbsp; Cursor</p>
 
-<table width="100%">
-<tr>
-<th width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.tr.md">Explainer Video</a></th>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
-  <p><b>Tek komut girin, hazır 2D hikâye videosu alın.</b><br/>Faceless kanallar için <b>11.600+ ⭐</b> üretici tercihi.</p>
-  <p>
-    • <b>Senaryo → Sesli &amp; Altyazılı 1080p Video</b><br/>
-    • <b>20+ Viral 2D &amp; Beyaz Tahta Karakter Stili</b><br/>
-    • <b>Director Kontrolü + %100 AutoPilot</b>
-  </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>2.000+ Üreticili Telegram Grubuna Katıl →</b></a></p>
-  <div></div>
-</td>
-<td width="50%" valign="top">
-  <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.tr.md"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
-  <p><b>Kodla yazılmış 100+ viral YouTube ve 3D stili.</b><br/>1080p anlatım ve lansman videoları — $0 AI video API maliyeti.</p>
-  <p>
-    • <b>100+ Popüler YouTube Kanalı Stili ($0 API)</b><br/>
-    • <b>Tek Komut veya Repo → 1080p MP4</b><br/>
-    • <b>Yerel 16:9 &amp; 9:16 · Sıfır Bozuk AI Yazısı</b>
-  </p>
-  <p>🌐 <a href="https://doorlessai.github.io/explainer-video/?lang=tr"><b>100+ Stili Canlı İncele →</b></a></p>
-  <div></div>
-</td>
-</tr>
-</table>
+<p align="center"><a href="https://x.com/AveryRunsAI">𝕏 @AveryRunsAI</a> &nbsp;·&nbsp; <a href="https://telegram.me/stickmanskill">Telegram</a></p>

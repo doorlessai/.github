@@ -1,56 +1,37 @@
-<div align="center">
+<p align="center"><a href="https://github.com/doorlessai">🇺🇸&nbsp;EN</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.zh-CN.md">🇨🇳&nbsp;简中</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.ja.md">🇯🇵&nbsp;日本語</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.ko.md">🇰🇷&nbsp;한국어</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.fr.md">🇫🇷&nbsp;FR</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.pt-BR.md">🇧🇷&nbsp;PT-BR</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.tr.md">🇹🇷&nbsp;TR</a> &nbsp; <strong>🇮🇩&nbsp;ID</strong> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.es.md">🇪🇸&nbsp;ES</a></p>
 
-[🇺🇸 EN](https://github.com/doorlessai) · [🇨🇳 简中](https://github.com/doorlessai/.github/blob/main/profile/README.zh-CN.md) · [🇯🇵 日本語](https://github.com/doorlessai/.github/blob/main/profile/README.ja.md) · [🇰🇷 한국어](https://github.com/doorlessai/.github/blob/main/profile/README.ko.md) · [🇫🇷 FR](https://github.com/doorlessai/.github/blob/main/profile/README.fr.md) · [🇧🇷 PT-BR](https://github.com/doorlessai/.github/blob/main/profile/README.pt-BR.md) · [🇹🇷 TR](https://github.com/doorlessai/.github/blob/main/profile/README.tr.md) · [**🇮🇩 ID**](https://github.com/doorlessai/.github/blob/main/profile/README.id.md) · [🇪🇸 ES](https://github.com/doorlessai/.github/blob/main/profile/README.es.md)
+<p align="center"><img src="https://doorlessai.github.io/.github/assets/doorless-world.png" alt="Doorless Labs" width="100%"></p>
 
-<p><img src="https://doorlessai.github.io/.github/assets/doorless-hero.png?v=2" width="100%" alt="Doorless Labs — The internet gave everyone a voice. We're giving everyone a studio." /></p>
+<h3 align="center">Internet memberi semua orang kesempatan untuk bersuara.<br>Kami ingin setiap orang punya studio sendiri.</h3>
 
-[![Live Studio](https://img.shields.io/badge/Live_Studio-100%2B_Styles-F59E0B?style=for-the-badge&logo=youtube&logoColor=white)](https://doorlessai.github.io/explainer-video/?lang=id)
-[![X](https://img.shields.io/badge/X-Tutorials_%26_Drops-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AveryRunsAI)
-[![Telegram](https://img.shields.io/badge/Telegram-2%2C000%2B_Creators-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.me/stickmanskill)
+Siapa pun yang punya cerita seharusnya bisa membuat film sendiri. Karena itu, kami merangkum keahlian sebuah studio animasi dalam perangkat AI sumber terbuka.
 
-</div>
+## [Stickman Video Director&nbsp;↗](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.id.md#quick-start "Mulai cepat")
 
-Selama tiga puluh tahun, setiap gelombang teknologi menerangi cakrawala — namun tetap mengunci pintu studio produksi yang sesungguhnya.
+Ubah beberapa baris teks menjadi cerita animasi.
 
-**Karena itu kami membangun studio tanpa pintu.**
+<p><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — Ubah beberapa baris teks menjadi cerita animasi." width="100%"></p>
 
-Silakan langsung masuk — tanpa memandang latar belakang teknis, anggaran, atau perangkat Anda. Di sini kami merancang AI video director open source dan mesin visual 3D berbasis kode murni untuk **Claude Code, Codex, Antigravity, Cursor, dan lainnya**, agar percikan rasa ingin tahu, selera, dan sebaris teks saja sudah cukup menghidupkan sebuah dunia.
+- Pilih dari **20 gaya**, mulai dari karakter gambar tangan hingga animasi papan tulis.
+- Tinjau naskah dan papan cerita sebelum produksi.
+- Tambahkan narasi, takarir, dan efek suara.
 
-Tanpa penjaga gerbang. Tanpa kuncian platform. Setiap minggu gaya visual baru dan alat kreatif lahir di ruang terbuka bersama para pembuat karya dari seluruh dunia.
+[**🎨&nbsp;Lihat&nbsp;gaya**](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.id.md#style-gallery) · [**💬&nbsp;Gabung&nbsp;grup**](https://telegram.me/stickmanskill)
 
-✨ *Creativity belongs in the open.*
+## [Explainer Video&nbsp;↗](https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.id.md#quick-start "Mulai cepat")
+
+Ubah ide, data, atau repositori GitHub menjadi video penjelasan atau peluncuran produk.
+
+<p><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — Ubah ide, data, atau repositori GitHub menjadi video penjelasan atau peluncuran produk." width="100%"></p>
+
+- Pilih dari **132 templat** untuk visualisasi data, adegan 3D, dan demo produk.
+- Sesuaikan animasi lewat kode lalu render di komputer sendiri.
+- Ekspor sebagai **MP4 1080p** dalam format lanskap (16:9) atau potret (9:16).
+
+[**🗂️&nbsp;Lihat&nbsp;templat**](https://doorlessai.github.io/explainer-video/?lang=id) · [**💬&nbsp;Gabung&nbsp;grup**](https://t.me/explainerskill)
 
 ---
 
-### 🎬 Proyek Unggulan Open Source
+<p align="center">Claude Code &nbsp;·&nbsp; Codex &nbsp;·&nbsp; Antigravity &nbsp;·&nbsp; Cursor</p>
 
-<table width="100%">
-<tr>
-<th width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.id.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.id.md">Explainer Video</a></th>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.id.md"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
-  <p><b>Satu prompt masuk, video cerita 2D selesai.</b><br/>Dipakai <b>11.600+ ⭐</b> kreator channel faceless.</p>
-  <p>
-    • <b>Naskah → Video 1080p Bersuara &amp; Subtitle</b><br/>
-    • <b>20+ Gaya Karakter 2D &amp; Papan Tulis Viral</b><br/>
-    • <b>Kontrol Director + 100% AutoPilot</b>
-  </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Gabung 2.000+ Kreator di Telegram →</b></a></p>
-  <div></div>
-</td>
-<td width="50%" valign="top">
-  <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.id.md"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
-  <p><b>100+ gaya YouTube &amp; 3D viral, ditulis dengan kode.</b><br/>Video explainer &amp; rilis produk 1080p — biaya API video AI $0.</p>
-  <p>
-    • <b>100+ Gaya Channel YouTube Populer (API $0)</b><br/>
-    • <b>1 Prompt atau Repo → MP4 1080p</b><br/>
-    • <b>16:9 &amp; 9:16 Asli · Tanpa Teks AI Rusak</b>
-  </p>
-  <p>🌐 <a href="https://doorlessai.github.io/explainer-video/?lang=id"><b>Lihat 100+ Gaya Secara Langsung →</b></a></p>
-  <div></div>
-</td>
-</tr>
-</table>
+<p align="center"><a href="https://x.com/AveryRunsAI">𝕏 @AveryRunsAI</a> &nbsp;·&nbsp; <a href="https://telegram.me/stickmanskill">Telegram</a></p>
