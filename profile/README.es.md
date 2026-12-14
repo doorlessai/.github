@@ -33,5 +33,3 @@ Convierte una idea, datos o un repositorio de GitHub en un vídeo explicativo o 
 ---
 
 <p align="center">Claude Code &nbsp;·&nbsp; Codex &nbsp;·&nbsp; Antigravity &nbsp;·&nbsp; Cursor</p>
-
-<p align="center"><a href="https://x.com/AveryRunsAI">𝕏 @AveryRunsAI</a> &nbsp;·&nbsp; <a href="https://telegram.me/stickmanskill">Telegram</a></p>
