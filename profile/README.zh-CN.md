@@ -8,12 +8,9 @@
 
 ✨ *Creativity belongs in the open. 创作本该敞开大门。*
 
----
+## 🎬 Stickman Video Director
 
-<p>
-  <b>🎬 Stickman Video Director</b><br/>
-  发一句话进，完整 2D 故事成片直出 —— 获 <b>11,600+ ⭐</b> 创作者认可，专为故事与科普频道打造。
-</p>
+<p>发一句话进，完整 2D 故事成片直出 —— 获 <b>11,600+ ⭐</b> 创作者认可，专为故事与科普频道打造。</p>
 
 <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — 官方宣传片" width="100%" /></a></p>
 
@@ -23,12 +20,9 @@
 
 <p>📦 <a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md"><b>查看 GitHub 仓库 →</b></a> &nbsp;·&nbsp; 💬 <a href="https://telegram.me/stickmanskill"><b>加入 2,000+ 人火柴人 Telegram 社区 →</b></a></p>
 
----
+## 🌐 Explainer Video
 
-<p>
-  <b>🌐 Explainer Video</b><br/>
-  纯代码复刻 100+ 油管顶流 3D 与动画大片 —— <b>$0 AI 视频 API 费用</b>，零文字乱码与画面崩坏。
-</p>
+<p>纯代码复刻 100+ 油管顶流 3D 与动画大片 —— <b>$0 AI 视频 API 费用</b>，零文字乱码与画面崩坏。</p>
 
 <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.zh-CN.md"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — 官方宣传片" width="100%" /></a></p>
 

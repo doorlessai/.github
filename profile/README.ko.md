@@ -8,12 +8,9 @@
 
 ✨ *Creativity belongs in the open.*
 
----
+## 🎬 Stickman Video Director
 
-<p>
-  <b>🎬 Stickman Video Director</b><br/>
-  메시지 한 줄로 완성되는 2D 스토리 영상 —— <b>11,600+ ⭐</b> 크리에이터가 선택한 페이슬리스 채널 엔진.
-</p>
+<p>메시지 한 줄로 완성되는 2D 스토리 영상 —— <b>11,600+ ⭐</b> 크리에이터가 선택한 페이슬리스 채널 엔진.</p>
 
 <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ko.md"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — 공식 쇼릴" width="100%" /></a></p>
 
@@ -23,12 +20,9 @@
 
 <p>📦 <a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ko.md"><b>GitHub에서 보기 →</b></a> &nbsp;·&nbsp; 💬 <a href="https://telegram.me/stickmanskill"><b>2,000명+ 스틱맨 Telegram 커뮤니티 →</b></a></p>
 
----
+## 🌐 Explainer Video
 
-<p>
-  <b>🌐 Explainer Video</b><br/>
-  100+ 인기 YouTube &amp; 3D 화풍을 순수 코드로 구현 —— <b>AI 영상 API 비용 $0</b>, 텍스트 깨짐 제로.
-</p>
+<p>100+ 인기 YouTube &amp; 3D 화풍을 순수 코드로 구현 —— <b>AI 영상 API 비용 $0</b>, 텍스트 깨짐 제로.</p>
 
 <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.ko.md"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — 공식 런칭 트레일러" width="100%" /></a></p>
 

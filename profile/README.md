@@ -8,12 +8,9 @@ Walk right in — regardless of your technical background, budget, or gear. We c
 
 ✨ *Creativity belongs in the open.*
 
----
+## 🎬 Stickman Video Director
 
-<p>
-  <b>🎬 Stickman Video Director</b><br/>
-  One prompt in, finished 2D story video out — loved by <b>11,600+ ⭐</b> creators for faceless channels.
-</p>
+<p>One prompt in, finished 2D story video out — loved by <b>11,600+ ⭐</b> creators for faceless channels.</p>
 
 <p><a href="https://github.com/doorlessai/stickman-video-director"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — Official Showreel" width="100%" /></a></p>
 
@@ -23,12 +20,9 @@ Walk right in — regardless of your technical background, budget, or gear. We c
 
 <p>📦 <a href="https://github.com/doorlessai/stickman-video-director"><b>Explore on GitHub →</b></a> &nbsp;·&nbsp; 💬 <a href="https://telegram.me/stickmanskill"><b>Join 2,000+ Creators on Telegram →</b></a></p>
 
----
+## 🌐 Explainer Video
 
-<p>
-  <b>🌐 Explainer Video</b><br/>
-  100+ viral YouTube &amp; 3D styles, written in pure code — <b>$0 AI video cost</b>, zero AI text glitches.
-</p>
+<p>100+ viral YouTube &amp; 3D styles, written in pure code — <b>$0 AI video cost</b>, zero AI text glitches.</p>
 
 <p><a href="https://github.com/doorlessai/explainer-video"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — Official Launch Trailer" width="100%" /></a></p>
 

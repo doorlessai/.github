@@ -8,12 +8,9 @@ Teknik geçmişiniz, bütçeniz veya ekipmanınız ne olursa olsun içeri girin.
 
 ✨ *Creativity belongs in the open.*
 
----
+## 🎬 Stickman Video Director
 
-<p>
-  <b>🎬 Stickman Video Director</b><br/>
-  Tek istem girin, hazır 2D hikâye videosu alın —— faceless kanallar için <b>11.600+ ⭐</b> üretici tercihi.
-</p>
+<p>Tek istem girin, hazır 2D hikâye videosu alın —— faceless kanallar için <b>11.600+ ⭐</b> üretici tercihi.</p>
 
 <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — Resmî Tanıtım" width="100%" /></a></p>
 
@@ -23,12 +20,9 @@ Teknik geçmişiniz, bütçeniz veya ekipmanınız ne olursa olsun içeri girin.
 
 <p>📦 <a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md"><b>GitHub’da İncele →</b></a> &nbsp;·&nbsp; 💬 <a href="https://telegram.me/stickmanskill"><b>2.000+ Üreticili Telegram Grubuna Katıl →</b></a></p>
 
----
+## 🌐 Explainer Video
 
-<p>
-  <b>🌐 Explainer Video</b><br/>
-  Saf kodla yazılmış 100+ viral YouTube &amp; 3D stili —— <b>$0 AI video maliyeti</b>, sıfır bozuk AI metni.
-</p>
+<p>Saf kodla yazılmış 100+ viral YouTube &amp; 3D stili —— <b>$0 AI video maliyeti</b>, sıfır bozuk AI metni.</p>
 
 <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.tr.md"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — Resmî Tanıtım" width="100%" /></a></p>
 

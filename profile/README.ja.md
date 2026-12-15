@@ -8,12 +8,9 @@
 
 ✨ *Creativity belongs in the open.*
 
----
+## 🎬 Stickman Video Director
 
-<p>
-  <b>🎬 Stickman Video Director</b><br/>
-  ひと言送るだけで完成された 2D 物語動画へ —— <b>11,600+ ⭐</b> 突破、顔出しなしチャンネルの定番。
-</p>
+<p>ひと言送るだけで完成された 2D 物語動画へ —— <b>11,600+ ⭐</b> 突破、顔出しなしチャンネルの定番。</p>
 
 <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ja.md"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — 公式ショーリール" width="100%" /></a></p>
 
@@ -23,12 +20,9 @@
 
 <p>📦 <a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ja.md"><b>GitHub で見る →</b></a> &nbsp;·&nbsp; 💬 <a href="https://telegram.me/stickmanskill"><b>2,000人+ の Telegram コミュニティへ →</b></a></p>
 
----
+## 🌐 Explainer Video
 
-<p>
-  <b>🌐 Explainer Video</b><br/>
-  100+ の人気 YouTube &amp; 3D 画風を純コードで再現 —— <b>AI 動画 API 費用 $0</b>、文字化けゼロ。
-</p>
+<p>100+ の人気 YouTube &amp; 3D 画風を純コードで再現 —— <b>AI 動画 API 費用 $0</b>、文字化けゼロ。</p>
 
 <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.ja.md"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — 公式トレーラー" width="100%" /></a></p>
 

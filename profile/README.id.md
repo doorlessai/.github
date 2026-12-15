@@ -8,12 +8,9 @@ Silakan langsung masuk — apa pun latar belakang teknis, anggaran, atau perangk
 
 ✨ *Creativity belongs in the open.*
 
----
+## 🎬 Stickman Video Director
 
-<p>
-  <b>🎬 Stickman Video Director</b><br/>
-  Satu prompt masuk, video cerita 2D selesai —— dipercaya <b>11.600+ ⭐</b> kreator channel faceless.
-</p>
+<p>Satu prompt masuk, video cerita 2D selesai —— dipercaya <b>11.600+ ⭐</b> kreator channel faceless.</p>
 
 <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.id.md"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — Showreel Resmi" width="100%" /></a></p>
 
@@ -23,12 +20,9 @@ Silakan langsung masuk — apa pun latar belakang teknis, anggaran, atau perangk
 
 <p>📦 <a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.id.md"><b>Jelajahi di GitHub →</b></a> &nbsp;·&nbsp; 💬 <a href="https://telegram.me/stickmanskill"><b>Gabung 2.000+ Kreator di Telegram →</b></a></p>
 
----
+## 🌐 Explainer Video
 
-<p>
-  <b>🌐 Explainer Video</b><br/>
-  100+ gaya YouTube &amp; 3D viral dalam kode murni —— <b>biaya API video AI $0</b>, bebas teks AI rusak.
-</p>
+<p>100+ gaya YouTube &amp; 3D viral dalam kode murni —— <b>biaya API video AI $0</b>, bebas teks AI rusak.</p>
 
 <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.id.md"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — Trailer Resmi" width="100%" /></a></p>
 

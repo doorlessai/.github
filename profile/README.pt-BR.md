@@ -8,12 +8,9 @@ Pode entrar — independentemente da sua bagagem técnica, orçamento ou equipam
 
 ✨ *Creativity belongs in the open.*
 
----
+## 🎬 Stickman Video Director
 
-<p>
-  <b>🎬 Stickman Video Director</b><br/>
-  Um prompt entra, um vídeo 2D completo sai —— escolhido por <b>11.600+ ⭐</b> criadores de canais dark.
-</p>
+<p>Um prompt entra, um vídeo 2D completo sai —— escolhido por <b>11.600+ ⭐</b> criadores de canais dark.</p>
 
 <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.pt-BR.md"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — Showreel Oficial" width="100%" /></a></p>
 
@@ -23,12 +20,9 @@ Pode entrar — independentemente da sua bagagem técnica, orçamento ou equipam
 
 <p>📦 <a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.pt-BR.md"><b>Explorar no GitHub →</b></a> &nbsp;·&nbsp; 💬 <a href="https://telegram.me/stickmanskill"><b>Entrar com 2.000+ criadores no Telegram →</b></a></p>
 
----
+## 🌐 Explainer Video
 
-<p>
-  <b>🌐 Explainer Video</b><br/>
-  100+ estilos virais do YouTube e 3D em código puro —— <b>US$ 0 em API de vídeo IA</b>, zero textos distorcidos.
-</p>
+<p>100+ estilos virais do YouTube e 3D em código puro —— <b>US$ 0 em API de vídeo IA</b>, zero textos distorcidos.</p>
 
 <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.pt-BR.md"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — Trailer Oficial" width="100%" /></a></p>
 
