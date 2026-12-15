@@ -1,35 +1,39 @@
-<p align="center"><a href="https://github.com/doorlessai">🇺🇸&nbsp;EN</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.zh-CN.md">🇨🇳&nbsp;简中</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.ja.md">🇯🇵&nbsp;日本語</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.ko.md">🇰🇷&nbsp;한국어</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.fr.md">🇫🇷&nbsp;FR</a> &nbsp; <strong>🇧🇷&nbsp;PT-BR</strong> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.tr.md">🇹🇷&nbsp;TR</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.id.md">🇮🇩&nbsp;ID</a> &nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.es.md">🇪🇸&nbsp;ES</a></p>
+<p align="center"><a href="https://github.com/doorlessai">🇺🇸&nbsp;EN</a> &nbsp;·&nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.zh-CN.md">🇨🇳&nbsp;简中</a> &nbsp;·&nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.ja.md">🇯🇵&nbsp;日本語</a> &nbsp;·&nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.ko.md">🇰🇷&nbsp;한국어</a> &nbsp;·&nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.fr.md">🇫🇷&nbsp;FR</a> &nbsp;·&nbsp; <strong>🇧🇷&nbsp;PT-BR</strong> &nbsp;·&nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.tr.md">🇹🇷&nbsp;TR</a> &nbsp;·&nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.id.md">🇮🇩&nbsp;ID</a> &nbsp;·&nbsp; <a href="https://github.com/doorlessai/.github/blob/main/profile/README.es.md">🇪🇸&nbsp;ES</a></p>
 
-<p align="center"><img src="https://doorlessai.github.io/.github/assets/doorless-world.png" alt="Doorless Labs" width="100%"></p>
+<p align="center"><img src="https://doorlessai.github.io/.github/assets/doorless-world-hero.png?v=1" alt="Doorless Labs — The internet gave everyone a voice. We're giving everyone a studio." width="100%" /></p>
 
-<h3 align="center">A internet deu voz a todo mundo.<br>Queremos dar um estúdio a cada pessoa.</h3>
+Por trinta anos, cada onda tecnológica iluminou o horizonte — mas manteve o verdadeiro estúdio atrás de portas trancadas. **Por isso construímos um estúdio sem portas.**
 
-Quem tem uma história para contar deveria conseguir fazer um filme por conta própria. Por isso, reunimos as técnicas de um estúdio de animação em ferramentas de IA de código aberto.
+Pode entrar — independentemente da sua bagagem técnica, orçamento ou equipamento. Criamos diretores de vídeo com IA open source e motores 3D em código puro para **Claude Code, Codex, Antigravity, Cursor e mais**, para que um criador com curiosidade e um simples roteiro dirija um filme completo.
 
-## [Stickman Video Director&nbsp;↗](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.pt-BR.md#quick-start "Primeiros passos")
-
-Transforme algumas linhas de texto em uma história animada.
-
-<p><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — Transforme algumas linhas de texto em uma história animada." width="100%"></p>
-
-- Escolha entre **20 estilos**, do desenho à mão à animação em quadro branco.
-- Revise o roteiro e o storyboard antes da produção.
-- Adicione narração, legendas e efeitos sonoros.
-
-[**🎨&nbsp;Ver&nbsp;estilos**](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.pt-BR.md#style-gallery) · [**💬&nbsp;Entrar&nbsp;no&nbsp;grupo**](https://telegram.me/stickmanskill)
-
-## [Explainer Video&nbsp;↗](https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.pt-BR.md#quick-start "Primeiros passos")
-
-Transforme uma ideia, dados ou um repositório do GitHub em um vídeo explicativo ou de lançamento.
-
-<p><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — Transforme uma ideia, dados ou um repositório do GitHub em um vídeo explicativo ou de lançamento." width="100%"></p>
-
-- Use **132 modelos** para visualizar dados, criar cenas 3D e demonstrar produtos.
-- Ajuste a animação pelo código e renderize localmente.
-- Exporte em **MP4 1080p** na horizontal (16:9) ou na vertical (9:16).
-
-[**🗂️&nbsp;Ver&nbsp;modelos**](https://doorlessai.github.io/explainer-video/?lang=pt-BR) · [**💬&nbsp;Entrar&nbsp;no&nbsp;grupo**](https://t.me/explainerskill)
+✨ *Creativity belongs in the open.*
 
 ---
 
-<p align="center">Claude Code &nbsp;·&nbsp; Codex &nbsp;·&nbsp; Antigravity &nbsp;·&nbsp; Cursor</p>
+<p>
+  <b>🎬 Stickman Video Director</b><br/>
+  Um prompt entra, um vídeo 2D completo sai —— escolhido por <b>11.600+ ⭐</b> criadores de canais dark.
+</p>
+
+<p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.pt-BR.md"><img src="https://doorlessai.github.io/.github/assets/stickman-trailer.webp?v=2" alt="Stickman Video Director — Showreel Oficial" width="100%" /></a></p>
+
+- **Roteiro → Vídeo 1080p finalizado** — narração natural, legendas dinâmicas e efeitos sonoros num único fluxo.
+- **20+ estilos 2D e quadro branco virais** — personagens expressivos desenhados à mão para máxima retenção.
+- **Controle Director + 100% AutoPilot** — aprove roteiro e storyboard antes ou gere tudo no piloto automático.
+
+<p>📦 <a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.pt-BR.md"><b>Explorar no GitHub →</b></a> &nbsp;·&nbsp; 💬 <a href="https://telegram.me/stickmanskill"><b>Entrar com 2.000+ criadores no Telegram →</b></a></p>
+
+---
+
+<p>
+  <b>🌐 Explainer Video</b><br/>
+  100+ estilos virais do YouTube e 3D em código puro —— <b>US$ 0 em API de vídeo IA</b>, zero textos distorcidos.
+</p>
+
+<p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.pt-BR.md"><img src="https://doorlessai.github.io/.github/assets/explainer-trailer.webp?v=2" alt="Explainer Video — Trailer Oficial" width="100%" /></a></p>
+
+- **100+ estilos de grandes canais do YouTube (132 motores · US$ 0 API)** — Three.js & Canvas puros para mundos 3D, dados e lançamentos.
+- **1 prompt, dados ou Repo → MP4 1080p** — seu agente de IA orquestra e renderiza localmente sem você programar.
+- **QA nativo 16:9 e 9:16** — tipografia nítida sem sobreposição para YouTube, lançamentos SaaS e Shorts.
+
+<p>📦 <a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.pt-BR.md"><b>Explorar no GitHub →</b></a> &nbsp;·&nbsp; 🌐 <a href="https://doorlessai.github.io/explainer-video/?lang=pt-BR"><b>Explorar 100+ estilos ao vivo →</b></a></p>
